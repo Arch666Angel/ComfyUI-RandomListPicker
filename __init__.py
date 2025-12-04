@@ -487,7 +487,4 @@ NODE_DISPLAY_NAME_MAPPINGS["PromptCombinerSmall"] = "Prompt Combiner Small"
 NODE_CLASS_MAPPINGS["TagFileWriter"] = TagFileWriter
 NODE_DISPLAY_NAME_MAPPINGS["TagFileWriter"] = "Tag File Writer"
 
-NODE_CLASS_MAPPINGS["CharacterGallery"] = CharacterGallery
-NODE_DISPLAY_NAME_MAPPINGS["CharacterGallery"] = "Character Gallery"
-
 __all__ = ["NODE_CLASS_MAPPINGS", "NODE_DISPLAY_NAME_MAPPINGS"]
